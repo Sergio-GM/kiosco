@@ -1,0 +1,6 @@
+[
+  { "id": "cmb-des-001", "name": "Combo desayuno: Café + Croissant", "price": 4.49 },
+  { "id": "cmb-alm-001", "name": "Combo almuerzo: Hamburguesa + Refresco", "price": 7.99 },
+  { "id": "cmb-alm-002", "name": "Combo almuerzo: Pollo + Limonada", "price": 8.99 },
+  { "id": "cmb-pst-001", "name": "Combo postre: Brownie + Helado", "price": 5.99 }
+]

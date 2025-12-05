@@ -1,0 +1,29 @@
+{
+  "desayuno": [
+    { "id": "des-001", "name": "Café americano", "price": 1.99 },
+    { "id": "des-002", "name": "Jugo de naranja", "price": 2.49 },
+    { "id": "des-003", "name": "Croissant", "price": 2.99 },
+    { "id": "des-004", "name": "Panqueques", "price": 4.99 }
+  ],
+  "almuerzo": [
+    { "id": "alm-001", "name": "Hamburguesa clásica", "price": 6.99 },
+    { "id": "alm-002", "name": "Pollo a la plancha", "price": 7.49 },
+    { "id": "alm-003", "name": "Ensalada César", "price": 5.99 },
+    { "id": "alm-004", "name": "Pizza margarita (porción)", "price": 4.99 }
+  ],
+  "snacks": [
+    { "id": "snk-001", "name": "Papas fritas", "price": 2.49 },
+    { "id": "snk-002", "name": "Aros de cebolla", "price": 2.99 },
+    { "id": "snk-003", "name": "Nuggets", "price": 3.49 }
+  ],
+  "postres": [
+    { "id": "pst-001", "name": "Helado", "price": 2.99 },
+    { "id": "pst-002", "name": "Brownie", "price": 3.49 },
+    { "id": "pst-003", "name": "Cheesecake", "price": 3.99 }
+  ],
+  "bebidas": [
+    { "id": "beb-001", "name": "Refresco", "price": 1.49 },
+    { "id": "beb-002", "name": "Agua", "price": 1.00 },
+    { "id": "beb-003", "name": "Limonada", "price": 1.99 }
+  ]
+}

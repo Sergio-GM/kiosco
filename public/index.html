@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiosko Tecnológico</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Kiosko del Restaurante</h1>
+  </header>
+  <main class="layout">
+    <section class="menu">
+      <div class="tabs" id="tabs"></div>
+      <div class="items" id="items"></div>
+      <div class="combos">
+        <h2>Combos</h2>
+        <div class="items" id="combos"></div>
+      </div>
+    </section>
+    <aside class="cart">
+      <h2>Carrito</h2>
+      <ul id="cart-list"></ul>
+      <div class="totals">
+        <div>Subtotal: <span id="subtotal">$0.00</span></div>
+        <div>Descuento: <span id="discount">$0.00</span></div>
+        <div>Total: <strong id="total">$0.00</strong></div>
+      </div>
+      <div class="checkout">
+        <h3>Pago con tarjeta</h3>
+        <form id="payment-form">
+          <input type="text" id="card-name" placeholder="Nombre en la tarjeta" required />
+          <input type="text" id="card-number" placeholder="Número de tarjeta" required />
+          <div class="row">
+            <input type="text" id="card-exp" placeholder="MM/AA" required />
+            <input type="text" id="card-cvv" placeholder="CVV" required />
+          </div>
+          <button type="submit">Pagar</button>
+        </form>
+        <div id="payment-error" class="error"></div>
+      </div>
+    </aside>
+  </main>
+
+  <div class="invoice" id="invoice" hidden>
+    <div class="invoice-content">
+      <h2>Factura</h2>
+      <div>Número de orden: <strong id="inv-order"></strong></div>
+      <div>Fecha: <span id="inv-date"></span></div>
+      <table class="inv-table">
+        <thead>
+          <tr><th>Item</th><th>Categoría</th><th>Precio</th></tr>
+        </thead>
+        <tbody id="inv-items"></tbody>
+      </table>
+      <div class="inv-totals">
+        <div>Subtotal: <span id="inv-subtotal"></span></div>
+        <div>Descuento: <span id="inv-discount"></span></div>
+        <div>Total: <strong id="inv-total"></strong></div>
+      </div>
+      <div class="inv-actions">
+        <button id="print-btn" type="button">Imprimir</button>
+        <button id="close-invoice" type="button">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
